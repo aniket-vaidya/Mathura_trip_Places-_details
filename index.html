@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VAIDYA FAMILY TOUR – Heritage Journey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --royal-blue: #0b2545;
+            --gold: #c5a059;
+            --marble: #fcfcfc;
+            --text-gray: #444;
+            --accent-red: #8b0000;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f1ea; /* Subtle parchment feel */
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        /* --- Hero Header --- */
+        header {
+            background: linear-gradient(rgba(11, 37, 69, 0.8), rgba(11, 37, 69, 0.8)),
+                        url('https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=2071&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+            border-bottom: 8px solid var(--gold);
+        }
+
+        header h1 {
+            font-size: clamp(35px, 6vw, 60px);
+            margin: 0;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-weight: 300;
+        }
+
+        header p {
+            font-size: 20px;
+            letter-spacing: 2px;
+            margin-top: 15px;
+            opacity: 0.9;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--royal-blue);
+            font-weight: 700;
+            margin: 0 20px;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--gold); }
+
+        /* --- Sections --- */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .city-section { margin-bottom: 80px; }
+
+        .section-divider {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-divider h2 {
+            font-size: 40px;
+            color: var(--royal-blue);
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+            margin: 0;
+        }
+
+        .section-divider h2::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+            margin: 10px auto;
+        }
+
+/* Hide Google top toolbar
+body > .skiptranslate,
+.goog-te-banner-frame,
+.goog-te-balloon-frame {
+    display: none !important;
+}
+
+/* Prevent page from shifting down 
+body {
+    top: 0px !important;
+} */
+
+
+        /* --- Content Cards --- */
+        .monument-card {
+            background: white;
+            margin-bottom: 40px;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            overflow: hidden;
+            border-left: 5px solid var(--gold);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-header {
+            background: #fdfdfd;
+            padding: 25px 40px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .card-header h3 {
+            margin: 0;
+            color: var(--accent-red);
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .card-body {
+            padding: 30px 40px;
+            column-count: 1;
+            column-gap: 40px;
+        }
+
+        @media (min-width: 900px) {
+            .card-body { column-count: 2; }
+        }
+
+        .card-body p {
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-align: justify;
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--royal-blue);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .footer-content h2 { letter-spacing: 3px; margin-bottom: 10px; }
+        .footer-content p { opacity: 0.7; }
+
+        /* --- Utilities --- */
+        .highlight { color: var(--gold); font-weight: bold; }
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Vaidya Family Tour</h1>
+    <p>Agra • Braj Bhoomi • Delhi</p>
+</header>
+
+<nav>
+    <a href="#agra">Agra</a>
+    <a href="#braj">Braj Region</a>
+    <a href="#delhi">Delhi</a>
+
+    <!-- Google Translate dropdown -->
+    <span id="google_translate_element" style="margin-left:20px;"></span>
+</nav>
+
+
+<div class="container">
+
+    <section id="agra" class="city-section">
+        <div class="section-divider">
+            <h2>Agra Monuments</h2>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Taj Mahal</h3></div>
+            <div class="card-body">
+                <p>The <span class="highlight">Taj Mahal</span> is a 17th‑century Mughal mausoleum complex in Agra built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal between about 1631 and 1648. Both Shah Jahan and Mumtaz Mahal are entombed in the complex.</p>
+                <p>The main tomb is a nearly cubic white‑marble structure with a large onion dome, four minarets, intricate pietra dura inlay of semi‑precious stones, and a <span class="highlight">hasht‑bishisht</span> (eight‑chambered) plan symbolising the eight levels of paradise. The complex also includes a formal charbagh garden, a mosque, and a jawab building in red sandstone.</p>
+                <p>The entire ensemble follows strict bilateral symmetry along a central axis beside the Yamuna River. More than 20,000 artisans worked on it under a team of architects led by Ustad Ahmad Lahori. It is now a UNESCO World Heritage Site.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Mehtab Bagh</h3></div>
+            <div class="card-body">
+                <p>Mehtab Bagh is a charbagh‑style garden complex located directly across the Yamuna from the Taj Mahal, laid out to align with the Taj on the same north–south axis. It was originally developed during the late Mughal period and later restored by the ASI.</p>
+                <p>From Mehtab Bagh, visitors get a clear frontal view of the Taj, especially popular at sunset for photography. The garden’s layout continues the Taj complex’s larger riverfront garden tradition, framing the mausoleum in a broader designed landscape.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Agra Fort</h3></div>
+            <div class="card-body">
+                <p>Agra Fort is a massive red‑sandstone fort and palace complex serving as the main residence of several Mughal emperors. Akbar rebuilt an earlier brick fort (Badalgarh) beginning around 1565; work continued under Jahangir and Shah Jahan, who added many marble palaces.</p>
+                <p>The fort covers about 94 acres with 70‑foot‑high double walls and four principal gates. Inside are structures such as Jahangir Mahal, Khas Mahal, and Diwan‑i‑Am, showing a fusion of Islamic, Persian, and Hindu architectural elements.</p>
+                <p>Agra Fort is also where Shah Jahan was later confined by his son Aurangzeb, with a view towards the Taj Mahal.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Jama Masjid & Itmad‑ud‑Daulah</h3></div>
+            <div class="card-body">
+                <p><strong>Jama Masjid:</strong> A large congregational mosque built in the 17th century, notable for its red‑sandstone and white‑marble construction. It served as a major centre for Friday prayers.</p>
+                <p><strong>Itmad‑ud‑Daulah:</strong> Often called the <span class="highlight">“Baby Taj,”</span> this was built by Nur Jahan for her father. It is an important precursor to the Taj Mahal, using extensive pietra dura inlay and lattice screens in a more intimate scale.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Akbar’s Tomb (Sikandra)</h3></div>
+            <div class="card-body">
+                <p>The mausoleum of Emperor Akbar, begun by Akbar himself and completed by his son Jahangir. The complex combines red sandstone and white marble with a multi‑storey pyramidal tomb structure, reflecting Akbar’s interest in syncretic architecture.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="braj" class="city-section">
+        <div class="section-divider">
+            <h2>Mathura, Vrindavan & Braj</h2>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Krishna Janmabhoomi & Dwarkadhish</h3></div>
+            <div class="card-body">
+                <p><strong>Krishna Janmabhoomi:</strong> Venerated as the birthplace of Lord Krishna, associated with the prison cell (karagar) of King Kansa. Today it remains a major pilgrimage centre, especially during Janmashtami.</p>
+                <p><strong>Dwarkadhish Temple:</strong> A prominent temple dedicated to Krishna as “Lord of Dwarka,” known for its ornate Rajasthani‑style architecture and colourful festivals near the Yamuna ghats.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Banke Bihari & ISKCON Temple</h3></div>
+            <div class="card-body">
+                <p><strong>Banke Bihari:</strong> One of the most revered temples in Vrindavan. Known for intimate, bhakti‑centred worship where curtains are opened and closed frequently to shield the deity from the intense gaze of devotees.</p>
+                <p><strong>ISKCON Vrindavan:</strong> The Krishna Balaram Mandir is a spiritual hub for Gaudiya Vaishnavism, attracting both Indian and international devotees with daily kirtans and prasadam.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Prem Mandir (Vrindavan)</h3></div>
+            <div class="card-body">
+                <p>Established by Jagadguru Shri Kripalu Ji Maharaj, this white‑marble temple opened in 2012. It stands on a 54‑acre campus and is famous for intricate carvings illustrating the pastimes of Radha-Krishna.</p>
+                <p>Italian marble, elaborate lighting, and musical fountain shows create a visually striking environment, especially during the evening illumination.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Govardhan Parvat & Radha Rani</h3></div>
+            <div class="card-body">
+                <p><strong>Govardhan Hill:</strong> Venerated as a manifestation of Krishna himself. Devotees perform the Parikrama (circumambulation) to symbolise faith and humility, recalling how Krishna lifted the hill to protect his people.</p>
+                <p><strong>Radha Rani Temple:</strong> Located on a hill in Barsana, this is the main temple dedicated to Radha and is world-famous for the vibrant Lathmar Holi celebrations.</p>
+                <p><strong>Gokul:</strong> Traditionally identified as the place where Krishna was raised by Nanda and Yashoda, featuring numerous ghats and shrines linked to his childhood.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="delhi" class="city-section">
+        <div class="section-divider">
+            <h2>Delhi Landmarks</h2>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Qutub Minar & Lotus Temple</h3></div>
+            <div class="card-body">
+                <p><strong>Qutub Minar:</strong> A towering victory tower begun in 1199. It features five tapering storeys with Quranic inscriptions and honeycomb motifs. It is a UNESCO World Heritage site.</p>
+                <p><strong>Lotus Temple:</strong> A Baháʼí House of Worship with 27 marble-clad “petals.” It is a space for silent prayer and meditation, emphasizing the unity of all religions.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Akshardham & Red Fort</h3></div>
+            <div class="card-body">
+                <p><strong>Akshardham:</strong> A modern spiritual complex combining traditional stone carving with high-tech exhibitions, boat rides, and landscaped gardens dedicated to Bhagwan Swaminarayan.</p>
+                <p><strong>Red Fort:</strong> Built by Shah Jahan in red sandstone, this was the heart of the Mughal capital Shahjahanabad. It remains a symbol of Indian sovereignty and independence.</p>
+            </div>
+        </div>
+
+        <div class="monument-card">
+            <div class="card-header"><h3>Government & Heritage Sites</h3></div>
+            <div class="card-body">
+                <p><strong>Rashtrapati Bhawan & Sansad Bhawan:</strong> The seat of Indian power. These Lutyens’ Delhi landmarks combine imperial architecture with Indian motifs, surrounded by the famous Mughal Gardens.</p>
+                <p><strong>India Gate & Raj Ghat:</strong> National memorials dedicated to the soldiers of WWI and Mahatma Gandhi, respectively. Both serve as vital spaces for national remembrance.</p>
+                <p><strong>Connaught Place:</strong> A Georgian-style commercial hub designed in concentric circles, acting as the social and economic pulse of New Delhi since 1933.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <div class="footer-content">
+        <h2>VAIDYA FAMILY TOUR</h2>
+        <p>A Journey through Time, Faith, and Architecture</p>
+        <p style="margin-top: 30px; font-size: 14px;">© 2026 | All Rights Reserved</p>
+    </div>
+</footer>
+    <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',                          // original language
+        includedLanguages: 'en,hi,mr,gu,bn,ta,te',   // customize languages
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script type="text/javascript"
+        src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
+</body>
+</html>
